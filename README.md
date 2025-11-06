@@ -8,9 +8,6 @@ This Flutter application is a credit card spending tracker that lets you quickly
 - **Visualise progress** towards a monthly limit with an animated circular progress ring.  When you hit 80 % of your budget, the ring colour subtly shifts as a warning and a small banner appears.
 - **Insights screen** shows a pie chart of spending by category and lists the top three categories for the current month.
 - **Local persistence** using `shared_preferences` keeps your entries and limit between app launches.
-- **Delightful UX** with smooth animations, haptic feedback on important interactions, and friendly empty states (using Lottie if desired).
-- **Customisable theme** based on the provided colour palette.  All colours are defined in one place so you can adjust them to suit your brand.
-
 ### Getting Started (Windows 11 + VS Code)
 
 1. **Verify your Flutter setup.**  In a terminal, run:
